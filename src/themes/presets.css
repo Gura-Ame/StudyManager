@@ -1,0 +1,136 @@
+:root,
+[data-theme="academic-light"] {
+  /* Surface & Container Layers */
+  --bg-canvas: #f8fafc;
+  --bg-surface: #ffffff;
+  --bg-elevated: #f1f5f9;
+  --border-subtle: #e2e8f0;
+  --border-strong: #cbd5e1;
+
+  /* Typography (WCAG AA compliant) */
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+
+  /* Brand & Interactive Elements */
+  --accent-primary: #4f46e5;
+  --accent-primary-fg: #ffffff;
+  --accent-subtle: rgba(79, 70, 229, 0.10);
+  --focus-ring: #3898ec;
+
+  /* FSRS Rating Semantic Tokens */
+  --fsrs-again-bg: rgba(239, 68, 68, 0.12);
+  --fsrs-again-fg: #b91c1c;
+  --fsrs-hard-bg: rgba(245, 158, 11, 0.14);
+  --fsrs-hard-fg: #92400e;
+  --fsrs-good-bg: rgba(16, 185, 129, 0.12);
+  --fsrs-good-fg: #047857;
+  --fsrs-easy-bg: rgba(14, 165, 233, 0.12);
+  --fsrs-easy-fg: #0369a1;
+
+  /* Reminder Countdown Urgency Tokens */
+  --urgency-overdue-bg: rgba(239, 68, 68, 0.12);
+  --urgency-overdue-fg: #b91c1c;
+  --urgency-today-bg: rgba(245, 158, 11, 0.14);
+  --urgency-today-fg: #92400e;
+  --urgency-upcoming-bg: rgba(100, 116, 139, 0.12);
+  --urgency-upcoming-fg: #334155;
+
+  /* Status & Callout Tokens */
+  --status-success-bg: rgba(16, 185, 129, 0.12);
+  --status-success-fg: #047857;
+  --status-warning-bg: rgba(245, 158, 11, 0.14);
+  --status-warning-fg: #92400e;
+  --status-danger-bg: rgba(239, 68, 68, 0.12);
+  --status-danger-fg: #b91c1c;
+  --overlay-backdrop: rgba(15, 23, 42, 0.45);
+}
+
+/* Claude / Anthropic Warm Parchment & Terracotta Design System */
+[data-theme="warm-paper"] {
+  --bg-canvas: #f5f4ed;
+  --bg-surface: #faf9f5;
+  --bg-elevated: #e8e6dc;
+  --border-subtle: #e8e6dc;
+  --border-strong: #d1cfc5;
+
+  --text-primary: #141413;
+  --text-secondary: #5e5d59;
+  --text-muted: #66645e;
+
+  --accent-primary: #b84e2c;
+  --accent-primary-fg: #faf9f5;
+  --accent-subtle: rgba(201, 100, 66, 0.14);
+  --focus-ring: #3898ec;
+
+  --fsrs-again-bg: rgba(181, 51, 51, 0.12);
+  --fsrs-again-fg: #9e2626;
+  --fsrs-hard-bg: rgba(180, 83, 9, 0.14);
+  --fsrs-hard-fg: #8c3f08;
+  --fsrs-good-bg: rgba(45, 106, 79, 0.13);
+  --fsrs-good-fg: #245740;
+  --fsrs-easy-bg: rgba(61, 61, 58, 0.12);
+  --fsrs-easy-fg: #3d3d3a;
+
+  --urgency-overdue-bg: rgba(181, 51, 51, 0.12);
+  --urgency-overdue-fg: #9e2626;
+  --urgency-today-bg: rgba(201, 100, 66, 0.16);
+  --urgency-today-fg: #963c1e;
+  --urgency-upcoming-bg: rgba(94, 93, 89, 0.12);
+  --urgency-upcoming-fg: #4d4c48;
+
+  --status-success-bg: rgba(45, 106, 79, 0.13);
+  --status-success-fg: #245740;
+  --status-warning-bg: rgba(201, 100, 66, 0.15);
+  --status-warning-fg: #8c361a;
+  --status-danger-bg: rgba(181, 51, 51, 0.12);
+  --status-danger-fg: #b53333;
+  --overlay-backdrop: rgba(20, 20, 19, 0.48);
+
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --shadow-sm: 0 0 0 0.0625rem #f0eee6;
+  --shadow-md: 0 0 0 0.0625rem #d1cfc5, 0 0.25rem 1.5rem rgba(0, 0, 0, 0.05);
+  --shadow-lg: 0 0 0 0.0625rem #d1cfc5, 0 0.75rem 2rem rgba(20, 20, 19, 0.12);
+}
+
+[data-theme="midnight-focus"] {
+  --bg-canvas: #0b1120;
+  --bg-surface: #111827;
+  --bg-elevated: #1e293b;
+  --border-subtle: #1e293b;
+  --border-strong: #334155;
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+
+  --accent-primary: #6366f1;
+  --accent-primary-fg: #ffffff;
+  --accent-subtle: rgba(99, 102, 241, 0.22);
+  --focus-ring: #60a5fa;
+
+  --fsrs-again-bg: rgba(248, 113, 113, 0.18);
+  --fsrs-again-fg: #fca5a5;
+  --fsrs-hard-bg: rgba(251, 191, 36, 0.18);
+  --fsrs-hard-fg: #fcd34d;
+  --fsrs-good-bg: rgba(52, 211, 153, 0.18);
+  --fsrs-good-fg: #6ee7b7;
+  --fsrs-easy-bg: rgba(56, 189, 248, 0.18);
+  --fsrs-easy-fg: #7dd3fc;
+
+  --urgency-overdue-bg: rgba(248, 113, 113, 0.18);
+  --urgency-overdue-fg: #fca5a5;
+  --urgency-today-bg: rgba(251, 191, 36, 0.18);
+  --urgency-today-fg: #fcd34d;
+  --urgency-upcoming-bg: rgba(148, 163, 184, 0.16);
+  --urgency-upcoming-fg: #cbd5e1;
+
+  --status-success-bg: rgba(52, 211, 153, 0.18);
+  --status-success-fg: #6ee7b7;
+  --status-warning-bg: rgba(251, 191, 36, 0.18);
+  --status-warning-fg: #fcd34d;
+  --status-danger-bg: rgba(248, 113, 113, 0.18);
+  --status-danger-fg: #fca5a5;
+  --overlay-backdrop: rgba(2, 6, 23, 0.72);
+}
